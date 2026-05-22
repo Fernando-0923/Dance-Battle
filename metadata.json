@@ -1,0 +1,6 @@
+{
+  "name": "Dance Battles",
+  "description": "Interactive head-to-head dance-off battles, trending routine challenges, live street streaming, scrollable highlights feed, divisions leaderboard, and direct chat collaborations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
